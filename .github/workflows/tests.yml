@@ -25,5 +25,5 @@ jobs:
           pip install coverage
       - name: Run tests with coverage
         run: |
-          coverage run -m pytest
-          coverage report -m
+          coverage run --source=math_utils -m pytest
+          coverage report -m --fail-under=80
